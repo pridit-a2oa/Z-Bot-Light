@@ -42,7 +42,7 @@
     "moment": "^2.31.0",
     "node-schedule": "^2.1.2",
     "nodejs-tail": "^1.1.1",
-    "underscore": "^1.13.8"
+    "underscore": "^1.13.9"
   },
   "overrides": {
     "minimist": "^1.2.8",
